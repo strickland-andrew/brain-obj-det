@@ -12,8 +12,6 @@ The goal of this project is to develop a pipeline for using object detection to 
 ## Repo Structure
 * Initial EDA for the dataset is found in `notebooks/01_EDA.ipynb`
   * Outputs from this are saved in `outputs/eda`
-* `data/processed` contains processed versions of the raw data
-  * Currently only has an image intensity stats file
 
 ## Next Steps:
 1. TBD
