@@ -19,7 +19,7 @@ REQUIRED_COLUMNS = {
 }
 
 def load_manifest(
-        path: Path = MANIFEST_PATH,
+        path: Path | str = MANIFEST_PATH,
 ) -> pd.DataFrame:
     """
     Load the BRISC2025 dataset manifest.
@@ -34,7 +34,8 @@ def load_manifest(
     pd.DataFrame
         Dataset manifest.
     """
-
+    path = Path(path)
+    
     if not path.exists():
         raise FileNotFoundError(
             f"Manifest not found: {path}"
