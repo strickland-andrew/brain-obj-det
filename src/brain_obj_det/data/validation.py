@@ -1,0 +1,1 @@
+"""Validate images, masks, metadata, and file relationships."""

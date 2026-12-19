@@ -1,0 +1,1 @@
+"""Handle image resizing, normalization, and format conversion."""

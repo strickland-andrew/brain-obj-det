@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brain-obj-det"
+version = "0.1.0"
+description = "Brain tumor object detection and segmentation"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "Pillow",
+    "matplotlib",
+    "seaborn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
