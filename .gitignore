@@ -3,3 +3,5 @@ data/raw/*
 
 # ignore .venv
 .venv
+
+*.egg-info
