@@ -5,3 +5,5 @@ data/raw/*
 .venv
 
 *.egg-info
+
+__pycache__
